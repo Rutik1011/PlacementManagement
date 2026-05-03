@@ -1,0 +1,12 @@
+{
+  "name": "sipms",
+  "version": "1.0.0",
+  "description": "A production-ready full-stack web application for managing internships, student applications, interviews, and placements with role-based access control.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
